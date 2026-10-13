@@ -49,6 +49,7 @@ I'm **Arian Miraki**, a developer passionate about building modern, fast and wel
 <!--PROJECTS:START-->
 | Project | Description | Stack | Stars | Updated |
 |---|---|---|---:|---|
+| [**Stackstrike**](https://github.com/arianmi7/Stackstrike) | Cross-platform command-line network & security toolkit — works the same on Linux, macOS, Windows CMD and PowerShell. | `JavaScript` | 1 | 2026-10-12 |
 | [**Online-IDE**](https://github.com/arianmi7/Online-IDE) | Requirements: Node.js ≥ 20. For running languages you need their toolchains on the machine (or use the Docker image, which ships them all). | `JavaScript` | 1 | 2026-10-07 |
 | [**auth-panel**](https://github.com/arianmi7/auth-panel) | A modern, responsive authentication panel designed with Tailwind CSS and Vite, focused on clean UI and user experience. | `JavaScript` | 1 | 2026-10-04 |
 | [**ARIANSTACK**](https://github.com/arianmi7/ARIANSTACK) | A technology platform that guides Developers from learning code to landing real Projects. | `JavaScript` | 1 | 2026-10-03 |
