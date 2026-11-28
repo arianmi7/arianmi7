@@ -35,6 +35,8 @@ function firstParagraph(md = '') {
   for (const block of clean.split(/\n\s*\n/)) {
     const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
     if (!lines.length || /^(#|!\[|\[!\[|<|\||>|---|===|\*\*\*|- \[|[-*] )/.test(lines[0])) continue;
+    // Skip setup/meta blocks (e.g. "Requirements: Node.js ≥ 20 ...") - they are not project descriptions.
+    if (/^(requirements?|prerequisites?|installation|install|usage|setup|getting started|note|warning)\b/i.test(lines[0])) continue;
     const text = lines.join(' ')
       .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
       .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
