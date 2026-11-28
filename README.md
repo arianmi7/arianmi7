@@ -77,8 +77,9 @@ I'm **Arian Miraki**, a full-stack developer working across application developm
 <!--PROJECTS:START-->
 | Project | Description | Stack | Stars | Updated |
 |---|---|---|---:|---|
+| [**Online-IDE**](https://github.com/arianmi7/Online-IDE) | Requirements: Node.js ≥ 20. For running languages you need their toolchains on the machine (or use the Docker image, which ships them all). | `JavaScript` | 1 | 2026-11-28 |
+| [**whoami-audit**](https://github.com/arianmi7/whoami-audit) | Who Am I... is a cross-platform command-line tool that checks a public website's domain, DNS, hosting signals, TLS certificate, HTTP security configuration, common exposed files... | `JavaScript` | 0 | 2026-11-28 |
 | [**Stackstrike**](https://github.com/arianmi7/Stackstrike) | Cross-platform command-line network & security toolkit — works the same on Linux, macOS, Windows CMD and PowerShell. | `JavaScript` | 1 | 2026-10-12 |
-| [**Online-IDE**](https://github.com/arianmi7/Online-IDE) | Online IDE for running code in multiple languages, with a Docker image that bundles all required toolchains. | `JavaScript` | 1 | 2026-10-07 |
 | [**auth-panel**](https://github.com/arianmi7/auth-panel) | A modern, responsive authentication panel designed with Tailwind CSS and Vite, focused on clean UI and user experience. | `JavaScript` | 1 | 2026-10-04 |
 | [**ARIANSTACK**](https://github.com/arianmi7/ARIANSTACK) | A technology platform that guides Developers from learning code to landing real Projects. | `JavaScript` | 1 | 2026-10-03 |
 <!--PROJECTS:END-->
