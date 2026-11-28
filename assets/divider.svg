@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" role="presentation">
+  <defs>
+    <style>
+      .scan { animation: scanx 3s linear infinite; }
+      @keyframes scanx { from { transform: translateX(-200px); } to { transform: translateX(1200px); } }
+    </style>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ff41" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="9" width="1200" height="2" fill="#0f3d24"/>
+  <rect class="scan" x="0" y="8" width="200" height="4" fill="url(#g)"/>
+</svg>
